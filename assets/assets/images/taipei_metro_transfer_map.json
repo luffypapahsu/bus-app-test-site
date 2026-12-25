@@ -1,0 +1,2682 @@
+{
+  "version": 1,
+  "image": "taipei_metro_transfer_map.png",
+  "width": 1952,
+  "height": 1826,
+  "items": [
+    {
+      "id": "淡水",
+      "type": "station",
+      "station": "淡水",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.2466403162055336,
+          "y": 0.021114864864864864,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "淡水",
+      "hasTransferData": true
+    },
+    {
+      "id": "紅樹林",
+      "type": "station",
+      "station": "紅樹林",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.2466403162055336,
+          "y": 0.06756756756756757,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "紅樹林",
+      "hasTransferData": true
+    },
+    {
+      "id": "竹圍",
+      "type": "station",
+      "station": "竹圍",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.2466403162055336,
+          "y": 0.10388513513513513,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "竹圍",
+      "hasTransferData": true
+    },
+    {
+      "id": "關渡",
+      "type": "station",
+      "station": "關渡",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.27035573122529644,
+          "y": 0.14273648648648649,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "關渡",
+      "hasTransferData": true
+    },
+    {
+      "id": "忠義",
+      "type": "station",
+      "station": "忠義",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.30513833992094863,
+          "y": 0.14273648648648649,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "忠義",
+      "hasTransferData": true
+    },
+    {
+      "id": "復興崗",
+      "type": "station",
+      "station": "復興崗",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.34545454545454546,
+          "y": 0.14273648648648649,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "復興崗",
+      "hasTransferData": true
+    },
+    {
+      "id": "北投",
+      "type": "station",
+      "station": "北投",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.38735177865612647,
+          "y": 0.14273648648648649,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "北投",
+      "hasTransferData": true
+    },
+    {
+      "id": "新北投",
+      "type": "station",
+      "station": "新北投",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.38735177865612647,
+          "y": 0.1097972972972973,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "新北投",
+      "hasTransferData": true
+    },
+    {
+      "id": "奇岩",
+      "type": "station",
+      "station": "奇岩",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.4268774703557312,
+          "y": 0.17060810810810811,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "奇岩",
+      "hasTransferData": true
+    },
+    {
+      "id": "唭哩岸",
+      "type": "station",
+      "station": "唭哩岸",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.4268774703557312,
+          "y": 0.20523648648648649,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "唭哩岸",
+      "hasTransferData": true
+    },
+    {
+      "id": "石牌",
+      "type": "station",
+      "station": "石牌",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.4268774703557312,
+          "y": 0.23986486486486486,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "石牌",
+      "hasTransferData": true
+    },
+    {
+      "id": "明德",
+      "type": "station",
+      "station": "明德",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.4268774703557312,
+          "y": 0.27449324324324326,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "明德",
+      "hasTransferData": true
+    },
+    {
+      "id": "芝山",
+      "type": "station",
+      "station": "芝山",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.4268774703557312,
+          "y": 0.3091216216216216,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "芝山",
+      "hasTransferData": true
+    },
+    {
+      "id": "士林",
+      "type": "station",
+      "station": "士林",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.4268774703557312,
+          "y": 0.34375,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "士林",
+      "hasTransferData": true
+    },
+    {
+      "id": "劍潭",
+      "type": "station",
+      "station": "劍潭",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.4268774703557312,
+          "y": 0.3783783783783784,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "劍潭",
+      "hasTransferData": true
+    },
+    {
+      "id": "圓山",
+      "type": "station",
+      "station": "圓山",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.4268774703557312,
+          "y": 0.41300675675675674,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "圓山",
+      "hasTransferData": true
+    },
+    {
+      "id": "民權西路",
+      "type": "station",
+      "station": "民權西路",
+      "lines": [
+        "R",
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.4268774703557312,
+          "y": 0.44763513513513514,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "民權西路",
+      "hasTransferData": true
+    },
+    {
+      "id": "雙連",
+      "type": "station",
+      "station": "雙連",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.4268774703557312,
+          "y": 0.4822635135135135,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "雙連",
+      "hasTransferData": true
+    },
+    {
+      "id": "中山",
+      "type": "station",
+      "station": "中山",
+      "lines": [
+        "R",
+        "G"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.4268774703557312,
+          "y": 0.5168918918918919,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "中山",
+      "hasTransferData": true
+    },
+    {
+      "id": "台北車站",
+      "type": "station",
+      "station": "台北車站",
+      "lines": [
+        "R",
+        "BL"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.4268774703557312,
+          "y": 0.5625,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "台北車站",
+      "hasTransferData": true
+    },
+    {
+      "id": "台大醫院",
+      "type": "station",
+      "station": "台大醫院",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.4268774703557312,
+          "y": 0.5971283783783784,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "台大醫院",
+      "hasTransferData": true
+    },
+    {
+      "id": "中正紀念堂",
+      "type": "station",
+      "station": "中正紀念堂",
+      "lines": [
+        "R",
+        "G"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.44110671936758894,
+          "y": 0.6402027027027027,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "中正紀念堂",
+      "hasTransferData": true
+    },
+    {
+      "id": "東門",
+      "type": "station",
+      "station": "東門",
+      "lines": [
+        "R",
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.5043478260869565,
+          "y": 0.6402027027027027,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "東門",
+      "hasTransferData": true
+    },
+    {
+      "id": "大安森林公園",
+      "type": "station",
+      "station": "大安森林公園",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.5470355731225296,
+          "y": 0.6402027027027027,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "大安森林公園",
+      "hasTransferData": true
+    },
+    {
+      "id": "大安",
+      "type": "station",
+      "station": "大安",
+      "lines": [
+        "R",
+        "BR"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.5881422924901186,
+          "y": 0.6402027027027027,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "大安",
+      "hasTransferData": true
+    },
+    {
+      "id": "信義安和",
+      "type": "station",
+      "station": "信義安和",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.6529644268774704,
+          "y": 0.6402027027027027,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "信義安和",
+      "hasTransferData": true
+    },
+    {
+      "id": "台北101/世貿",
+      "type": "station",
+      "station": "台北101/世貿",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.7177865612648221,
+          "y": 0.6402027027027027,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "台北101/世貿",
+      "hasTransferData": true
+    },
+    {
+      "id": "象山",
+      "type": "station",
+      "station": "象山",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.7818181818181819,
+          "y": 0.6402027027027027,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "象山",
+      "hasTransferData": true
+    },
+    {
+      "id": "廣慈/奉天宮",
+      "type": "station",
+      "station": "廣慈/奉天宮",
+      "lines": [
+        "R"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.8466403162055336,
+          "y": 0.6402027027027027,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "廣慈/奉天宮",
+      "hasTransferData": true
+    },
+    {
+      "id": "動物園",
+      "type": "station",
+      "station": "動物園",
+      "lines": [
+        "BR"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.8363636363636363,
+          "y": 0.8716216216216216,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "動物園",
+      "hasTransferData": true
+    },
+    {
+      "id": "木柵",
+      "type": "station",
+      "station": "木柵",
+      "lines": [
+        "BR"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.7905138339920948,
+          "y": 0.8716216216216216,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "木柵",
+      "hasTransferData": true
+    },
+    {
+      "id": "萬芳社區",
+      "type": "station",
+      "station": "萬芳社區",
+      "lines": [
+        "BR"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.7470355731225297,
+          "y": 0.8716216216216216,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "萬芳社區",
+      "hasTransferData": true
+    },
+    {
+      "id": "萬芳醫院",
+      "type": "station",
+      "station": "萬芳醫院",
+      "lines": [
+        "BR"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.6972332015810276,
+          "y": 0.8716216216216216,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "萬芳醫院",
+      "hasTransferData": true
+    },
+    {
+      "id": "辛亥",
+      "type": "station",
+      "station": "辛亥",
+      "lines": [
+        "BR"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.666403162055336,
+          "y": 0.7964527027027027,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "辛亥",
+      "hasTransferData": true
+    },
+    {
+      "id": "麟光",
+      "type": "station",
+      "station": "麟光",
+      "lines": [
+        "BR"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.666403162055336,
+          "y": 0.7584459459459459,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "麟光",
+      "hasTransferData": true
+    },
+    {
+      "id": "六張犁",
+      "type": "station",
+      "station": "六張犁",
+      "lines": [
+        "BR"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.666403162055336,
+          "y": 0.722972972972973,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "六張犁",
+      "hasTransferData": true
+    },
+    {
+      "id": "科技大樓",
+      "type": "station",
+      "station": "科技大樓",
+      "lines": [
+        "BR"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.5881422924901186,
+          "y": 0.6672297297297297,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "科技大樓",
+      "hasTransferData": true
+    },
+    {
+      "id": "忠孝復興",
+      "type": "station",
+      "station": "忠孝復興",
+      "lines": [
+        "BR",
+        "BL"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.5881422924901186,
+          "y": 0.5625,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "忠孝復興",
+      "hasTransferData": true
+    },
+    {
+      "id": "南京復興",
+      "type": "station",
+      "station": "南京復興",
+      "lines": [
+        "BR",
+        "G"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.5881422924901186,
+          "y": 0.5168918918918919,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "南京復興",
+      "hasTransferData": true
+    },
+    {
+      "id": "中山國中",
+      "type": "station",
+      "station": "中山國中",
+      "lines": [
+        "BR"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.5881422924901186,
+          "y": 0.45861486486486486,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "中山國中",
+      "hasTransferData": true
+    },
+    {
+      "id": "松山機場",
+      "type": "station",
+      "station": "松山機場",
+      "lines": [
+        "BR"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.5881422924901186,
+          "y": 0.4239864864864865,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "松山機場",
+      "hasTransferData": true
+    },
+    {
+      "id": "大直",
+      "type": "station",
+      "station": "大直",
+      "lines": [
+        "BR"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.5881422924901186,
+          "y": 0.3893581081081081,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "大直",
+      "hasTransferData": true
+    },
+    {
+      "id": "劍南路",
+      "type": "station",
+      "station": "劍南路",
+      "lines": [
+        "BR"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.6205533596837944,
+          "y": 0.36908783783783783,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "劍南路",
+      "hasTransferData": true
+    },
+    {
+      "id": "西湖",
+      "type": "station",
+      "station": "西湖",
+      "lines": [
+        "BR"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.6632411067193675,
+          "y": 0.36908783783783783,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "西湖",
+      "hasTransferData": true
+    },
+    {
+      "id": "港墘",
+      "type": "station",
+      "station": "港墘",
+      "lines": [
+        "BR"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.7067193675889328,
+          "y": 0.36908783783783783,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "港墘",
+      "hasTransferData": true
+    },
+    {
+      "id": "文德",
+      "type": "station",
+      "station": "文德",
+      "lines": [
+        "BR"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.7494071146245059,
+          "y": 0.36908783783783783,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "文德",
+      "hasTransferData": true
+    },
+    {
+      "id": "內湖",
+      "type": "station",
+      "station": "內湖",
+      "lines": [
+        "BR"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.7913043478260869,
+          "y": 0.36908783783783783,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "內湖",
+      "hasTransferData": true
+    },
+    {
+      "id": "大湖公園",
+      "type": "station",
+      "station": "大湖公園",
+      "lines": [
+        "BR"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.8450592885375494,
+          "y": 0.36908783783783783,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "大湖公園",
+      "hasTransferData": true
+    },
+    {
+      "id": "葫洲",
+      "type": "station",
+      "station": "葫洲",
+      "lines": [
+        "BR"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.8845849802371542,
+          "y": 0.3902027027027027,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "葫洲",
+      "hasTransferData": true
+    },
+    {
+      "id": "東湖",
+      "type": "station",
+      "station": "東湖",
+      "lines": [
+        "BR"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.9106719367588932,
+          "y": 0.4189189189189189,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "東湖",
+      "hasTransferData": true
+    },
+    {
+      "id": "南港軟體園區",
+      "type": "station",
+      "station": "南港軟體園區",
+      "lines": [
+        "BR"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.9217391304347826,
+          "y": 0.4704391891891892,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "南港軟體園區",
+      "hasTransferData": true
+    },
+    {
+      "id": "南港展覽館",
+      "type": "station",
+      "station": "南港展覽館",
+      "lines": [
+        "BR",
+        "BL"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.9217391304347826,
+          "y": 0.5168918918918919,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "南港展覽館",
+      "hasTransferData": true
+    },
+    {
+      "id": "松山",
+      "type": "station",
+      "station": "松山",
+      "lines": [
+        "G"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.7952569169960474,
+          "y": 0.5168918918918919,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "松山",
+      "hasTransferData": true
+    },
+    {
+      "id": "南京三民",
+      "type": "station",
+      "station": "南京三民",
+      "lines": [
+        "G"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.7304347826086957,
+          "y": 0.5168918918918919,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "南京三民",
+      "hasTransferData": true
+    },
+    {
+      "id": "台北小巨蛋",
+      "type": "station",
+      "station": "台北小巨蛋",
+      "lines": [
+        "G"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.6656126482213439,
+          "y": 0.5168918918918919,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "台北小巨蛋",
+      "hasTransferData": true
+    },
+    {
+      "id": "松江南京",
+      "type": "station",
+      "station": "松江南京",
+      "lines": [
+        "G",
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.5359683794466403,
+          "y": 0.5168918918918919,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "松江南京",
+      "hasTransferData": true
+    },
+    {
+      "id": "北門",
+      "type": "station",
+      "station": "北門",
+      "lines": [
+        "G"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.35177865612648224,
+          "y": 0.5337837837837838,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "北門",
+      "hasTransferData": true
+    },
+    {
+      "id": "西門",
+      "type": "station",
+      "station": "西門",
+      "lines": [
+        "G",
+        "BL"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.35177865612648224,
+          "y": 0.5625,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "西門",
+      "hasTransferData": true
+    },
+    {
+      "id": "小南門",
+      "type": "station",
+      "station": "小南門",
+      "lines": [
+        "G"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.391304347826087,
+          "y": 0.6258445945945946,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "小南門",
+      "hasTransferData": true
+    },
+    {
+      "id": "古亭",
+      "type": "station",
+      "station": "古亭",
+      "lines": [
+        "G",
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.46956521739130436,
+          "y": 0.6756756756756757,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "古亭",
+      "hasTransferData": true
+    },
+    {
+      "id": "台電大樓",
+      "type": "station",
+      "station": "台電大樓",
+      "lines": [
+        "G"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.5035573122529644,
+          "y": 0.7119932432432432,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "台電大樓",
+      "hasTransferData": true
+    },
+    {
+      "id": "公館",
+      "type": "station",
+      "station": "公館",
+      "lines": [
+        "G"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.5320158102766799,
+          "y": 0.7423986486486487,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "公館",
+      "hasTransferData": true
+    },
+    {
+      "id": "萬隆",
+      "type": "station",
+      "station": "萬隆",
+      "lines": [
+        "G"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.5628458498023715,
+          "y": 0.7753378378378378,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "萬隆",
+      "hasTransferData": true
+    },
+    {
+      "id": "景美",
+      "type": "station",
+      "station": "景美",
+      "lines": [
+        "G"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.5794466403162055,
+          "y": 0.8040540540540541,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "景美",
+      "hasTransferData": true
+    },
+    {
+      "id": "大坪林",
+      "type": "station",
+      "station": "大坪林",
+      "lines": [
+        "G",
+        "Y"
+      ],
+      "operators": [
+        "臺北捷運",
+        "新北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.5794466403162055,
+          "y": 0.8386824324324325,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "大坪林",
+      "hasTransferData": true
+    },
+    {
+      "id": "七張",
+      "type": "station",
+      "station": "七張",
+      "lines": [
+        "G"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.5794466403162055,
+          "y": 0.8961148648648649,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "七張",
+      "hasTransferData": true
+    },
+    {
+      "id": "新店區公所",
+      "type": "station",
+      "station": "新店區公所",
+      "lines": [
+        "G"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.5794466403162055,
+          "y": 0.9307432432432432,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "新店區公所",
+      "hasTransferData": true
+    },
+    {
+      "id": "新店",
+      "type": "station",
+      "station": "新店",
+      "lines": [
+        "G"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.5794466403162055,
+          "y": 0.9653716216216216,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "新店",
+      "hasTransferData": true
+    },
+    {
+      "id": "小碧潭",
+      "type": "station",
+      "station": "小碧潭",
+      "lines": [
+        "G"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.5375494071146245,
+          "y": 0.8961148648648649,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "小碧潭",
+      "hasTransferData": true
+    },
+    {
+      "id": "頂埔",
+      "type": "station",
+      "station": "頂埔",
+      "lines": [
+        "BL"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.12490118577075099,
+          "y": 0.9459459459459459,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "頂埔",
+      "hasTransferData": true
+    },
+    {
+      "id": "永寧",
+      "type": "station",
+      "station": "永寧",
+      "lines": [
+        "BL"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.16442687747035573,
+          "y": 0.9028716216216216,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "永寧",
+      "hasTransferData": true
+    },
+    {
+      "id": "土城",
+      "type": "station",
+      "station": "土城",
+      "lines": [
+        "BL"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.20474308300395258,
+          "y": 0.8597972972972973,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "土城",
+      "hasTransferData": true
+    },
+    {
+      "id": "海山",
+      "type": "station",
+      "station": "海山",
+      "lines": [
+        "BL"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.23241106719367588,
+          "y": 0.8116554054054054,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "海山",
+      "hasTransferData": true
+    },
+    {
+      "id": "亞東醫院",
+      "type": "station",
+      "station": "亞東醫院",
+      "lines": [
+        "BL"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.23241106719367588,
+          "y": 0.7466216216216216,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "亞東醫院",
+      "hasTransferData": true
+    },
+    {
+      "id": "府中",
+      "type": "station",
+      "station": "府中",
+      "lines": [
+        "BL"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.23241106719367588,
+          "y": 0.7119932432432432,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "府中",
+      "hasTransferData": true
+    },
+    {
+      "id": "板橋",
+      "type": "station",
+      "station": "板橋",
+      "lines": [
+        "BL",
+        "Y"
+      ],
+      "operators": [
+        "臺北捷運",
+        "新北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.23241106719367588,
+          "y": 0.6773648648648649,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        },
+        {
+          "shape": "circle",
+          "x": 0.2490118577075099,
+          "y": 0.6731418918918919,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "板橋",
+      "hasTransferData": true
+    },
+    {
+      "id": "新埔",
+      "type": "station",
+      "station": "新埔",
+      "lines": [
+        "BL"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.23241106719367588,
+          "y": 0.643581081081081,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "新埔",
+      "hasTransferData": true
+    },
+    {
+      "id": "江子翠",
+      "type": "station",
+      "station": "江子翠",
+      "lines": [
+        "BL"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.23241106719367588,
+          "y": 0.6030405405405406,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "江子翠",
+      "hasTransferData": true
+    },
+    {
+      "id": "龍山寺",
+      "type": "station",
+      "station": "龍山寺",
+      "lines": [
+        "BL"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.2972332015810277,
+          "y": 0.5625,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "龍山寺",
+      "hasTransferData": true
+    },
+    {
+      "id": "善導寺",
+      "type": "station",
+      "station": "善導寺",
+      "lines": [
+        "BL"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.4893280632411067,
+          "y": 0.5625,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "善導寺",
+      "hasTransferData": true
+    },
+    {
+      "id": "忠孝新生",
+      "type": "station",
+      "station": "忠孝新生",
+      "lines": [
+        "BL",
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.5359683794466403,
+          "y": 0.5625,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "忠孝新生",
+      "hasTransferData": true
+    },
+    {
+      "id": "忠孝敦化",
+      "type": "station",
+      "station": "忠孝敦化",
+      "lines": [
+        "BL"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.641897233201581,
+          "y": 0.5625,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "忠孝敦化",
+      "hasTransferData": true
+    },
+    {
+      "id": "國父紀念館",
+      "type": "station",
+      "station": "國父紀念館",
+      "lines": [
+        "BL"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.6956521739130435,
+          "y": 0.5625,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "國父紀念館",
+      "hasTransferData": true
+    },
+    {
+      "id": "市政府",
+      "type": "station",
+      "station": "市政府",
+      "lines": [
+        "BL"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.7604743083003953,
+          "y": 0.5625,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "市政府",
+      "hasTransferData": true
+    },
+    {
+      "id": "永春",
+      "type": "station",
+      "station": "永春",
+      "lines": [
+        "BL"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.8142292490118577,
+          "y": 0.5625,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "永春",
+      "hasTransferData": true
+    },
+    {
+      "id": "後山埤",
+      "type": "station",
+      "station": "後山埤",
+      "lines": [
+        "BL"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.8466403162055336,
+          "y": 0.5625,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "後山埤",
+      "hasTransferData": true
+    },
+    {
+      "id": "昆陽",
+      "type": "station",
+      "station": "昆陽",
+      "lines": [
+        "BL"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.8790513833992095,
+          "y": 0.5625,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "昆陽",
+      "hasTransferData": true
+    },
+    {
+      "id": "南港",
+      "type": "station",
+      "station": "南港",
+      "lines": [
+        "BL"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.9217391304347826,
+          "y": 0.5506756756756757,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "南港",
+      "hasTransferData": true
+    },
+    {
+      "id": "蘆洲",
+      "type": "station",
+      "station": "蘆洲",
+      "lines": [
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.21106719367588933,
+          "y": 0.32094594594594594,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "蘆洲",
+      "hasTransferData": true
+    },
+    {
+      "id": "三民高中",
+      "type": "station",
+      "station": "三民高中",
+      "lines": [
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.23478260869565218,
+          "y": 0.34628378378378377,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "三民高中",
+      "hasTransferData": true
+    },
+    {
+      "id": "徐匯中學",
+      "type": "station",
+      "station": "徐匯中學",
+      "lines": [
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.2592885375494071,
+          "y": 0.3716216216216216,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "徐匯中學",
+      "hasTransferData": true
+    },
+    {
+      "id": "三和國中",
+      "type": "station",
+      "station": "三和國中",
+      "lines": [
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.28300395256916994,
+          "y": 0.3969594594594595,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "三和國中",
+      "hasTransferData": true
+    },
+    {
+      "id": "三重國小",
+      "type": "station",
+      "station": "三重國小",
+      "lines": [
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.3059288537549407,
+          "y": 0.4222972972972973,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "三重國小",
+      "hasTransferData": true
+    },
+    {
+      "id": "迴龍",
+      "type": "station",
+      "station": "迴龍",
+      "lines": [
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.06561264822134387,
+          "y": 0.7466216216216216,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "迴龍",
+      "hasTransferData": true
+    },
+    {
+      "id": "丹鳳",
+      "type": "station",
+      "station": "丹鳳",
+      "lines": [
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.06561264822134387,
+          "y": 0.6891891891891891,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "丹鳳",
+      "hasTransferData": true
+    },
+    {
+      "id": "輔大",
+      "type": "station",
+      "station": "輔大",
+      "lines": [
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.06561264822134387,
+          "y": 0.643581081081081,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "輔大",
+      "hasTransferData": true
+    },
+    {
+      "id": "新莊",
+      "type": "station",
+      "station": "新莊",
+      "lines": [
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.08537549407114625,
+          "y": 0.589527027027027,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "新莊",
+      "hasTransferData": true
+    },
+    {
+      "id": "頭前庄",
+      "type": "station",
+      "station": "頭前庄",
+      "lines": [
+        "O",
+        "Y"
+      ],
+      "operators": [
+        "臺北捷運",
+        "新北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.12806324110671938,
+          "y": 0.543918918918919,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "頭前庄",
+      "hasTransferData": true
+    },
+    {
+      "id": "先嗇宮",
+      "type": "station",
+      "station": "先嗇宮",
+      "lines": [
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.16284584980237155,
+          "y": 0.5067567567567568,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "先嗇宮",
+      "hasTransferData": true
+    },
+    {
+      "id": "三重",
+      "type": "station",
+      "station": "三重",
+      "lines": [
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.20553359683794467,
+          "y": 0.48817567567567566,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "三重",
+      "hasTransferData": true
+    },
+    {
+      "id": "菜寮",
+      "type": "station",
+      "station": "菜寮",
+      "lines": [
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.2592885375494071,
+          "y": 0.48817567567567566,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "菜寮",
+      "hasTransferData": true
+    },
+    {
+      "id": "台北橋",
+      "type": "station",
+      "station": "台北橋",
+      "lines": [
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.30434782608695654,
+          "y": 0.47635135135135137,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "台北橋",
+      "hasTransferData": true
+    },
+    {
+      "id": "大橋頭",
+      "type": "station",
+      "station": "大橋頭",
+      "lines": [
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.34624505928853755,
+          "y": 0.44763513513513514,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "大橋頭",
+      "hasTransferData": true
+    },
+    {
+      "id": "中山國小",
+      "type": "station",
+      "station": "中山國小",
+      "lines": [
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.491699604743083,
+          "y": 0.44763513513513514,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "中山國小",
+      "hasTransferData": true
+    },
+    {
+      "id": "行天宮",
+      "type": "station",
+      "station": "行天宮",
+      "lines": [
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.5359683794466403,
+          "y": 0.4822635135135135,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "行天宮",
+      "hasTransferData": true
+    },
+    {
+      "id": "頂溪",
+      "type": "station",
+      "station": "頂溪",
+      "lines": [
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.425296442687747,
+          "y": 0.7466216216216216,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "頂溪",
+      "hasTransferData": true
+    },
+    {
+      "id": "永安市場",
+      "type": "station",
+      "station": "永安市場",
+      "lines": [
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.425296442687747,
+          "y": 0.7922297297297297,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "永安市場",
+      "hasTransferData": true
+    },
+    {
+      "id": "景安",
+      "type": "station",
+      "station": "景安",
+      "lines": [
+        "O",
+        "Y"
+      ],
+      "operators": [
+        "臺北捷運",
+        "新北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.425296442687747,
+          "y": 0.8386824324324325,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "景安",
+      "hasTransferData": true
+    },
+    {
+      "id": "南勢角",
+      "type": "station",
+      "station": "南勢角",
+      "lines": [
+        "O"
+      ],
+      "operators": [
+        "臺北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.425296442687747,
+          "y": 0.8851351351351351,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "南勢角",
+      "hasTransferData": true
+    },
+    {
+      "id": "新北產業園區",
+      "type": "station",
+      "station": "新北產業園區",
+      "lines": [
+        "Y"
+      ],
+      "operators": [
+        "新北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.11146245059288537,
+          "y": 0.4265202702702703,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "新北產業園區",
+      "hasTransferData": true
+    },
+    {
+      "id": "幸福",
+      "type": "station",
+      "station": "幸福",
+      "lines": [
+        "Y"
+      ],
+      "operators": [
+        "新北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.11146245059288537,
+          "y": 0.47888513513513514,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "幸福",
+      "hasTransferData": true
+    },
+    {
+      "id": "新埔民生",
+      "type": "station",
+      "station": "新埔民生",
+      "lines": [
+        "Y"
+      ],
+      "operators": [
+        "新北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.21818181818181817,
+          "y": 0.6402027027027027,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "新埔民生",
+      "hasTransferData": true
+    },
+    {
+      "id": "板新",
+      "type": "station",
+      "station": "板新",
+      "lines": [
+        "Y"
+      ],
+      "operators": [
+        "新北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.28142292490118576,
+          "y": 0.7077702702702703,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "板新",
+      "hasTransferData": true
+    },
+    {
+      "id": "中原",
+      "type": "station",
+      "station": "中原",
+      "lines": [
+        "Y"
+      ],
+      "operators": [
+        "新北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.308300395256917,
+          "y": 0.7364864864864865,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "中原",
+      "hasTransferData": true
+    },
+    {
+      "id": "橋和",
+      "type": "station",
+      "station": "橋和",
+      "lines": [
+        "Y"
+      ],
+      "operators": [
+        "新北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.33201581027667987,
+          "y": 0.7618243243243243,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "橋和",
+      "hasTransferData": true
+    },
+    {
+      "id": "中和",
+      "type": "station",
+      "station": "中和",
+      "lines": [
+        "Y"
+      ],
+      "operators": [
+        "新北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.36284584980237156,
+          "y": 0.793918918918919,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "中和",
+      "hasTransferData": true
+    },
+    {
+      "id": "景平",
+      "type": "station",
+      "station": "景平",
+      "lines": [
+        "Y"
+      ],
+      "operators": [
+        "新北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.45849802371541504,
+          "y": 0.8386824324324325,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "景平",
+      "hasTransferData": true
+    },
+    {
+      "id": "秀朗橋",
+      "type": "station",
+      "station": "秀朗橋",
+      "lines": [
+        "Y"
+      ],
+      "operators": [
+        "新北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.4964426877470356,
+          "y": 0.8386824324324325,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "秀朗橋",
+      "hasTransferData": true
+    },
+    {
+      "id": "十四張",
+      "type": "station",
+      "station": "十四張",
+      "lines": [
+        "Y"
+      ],
+      "operators": [
+        "新北捷運"
+      ],
+      "regions": [
+        {
+          "shape": "circle",
+          "x": 0.5343873517786562,
+          "y": 0.8386824324324325,
+          "rx": 0.008695652173913044,
+          "ry": 0.009290540540540541
+        }
+      ],
+      "dataKey": "十四張",
+      "hasTransferData": true
+    },
+    {
+      "id": "peter__ty_23",
+      "type": "url",
+      "url": "https://www.instagram.com/peter__ty_23/",
+      "regions": [
+        {
+          "shape": "rect",
+          "x": 0.21106719367588933,
+          "y": 0.9375,
+          "w": 0.1976284584980237,
+          "h": 0.036317567567567564
+        }
+      ]
+    },
+    {
+      "id": "busghost.tw",
+      "type": "url",
+      "url": "https://www.instagram.com/busghost.tw/",
+      "regions": [
+        {
+          "shape": "rect",
+          "x": 0.46956521739130436,
+          "y": 0.27871621621621623,
+          "w": 0.17786561264822134,
+          "h": 0.033783783783783786
+        }
+      ]
+    }
+  ]
+}
