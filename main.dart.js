@@ -8725,29 +8725,30 @@ _.e=e
 _.f=f},
 abU:function abU(){},
 abV:function abV(){},
-abW(a){var s,r,q,p,o,n,m,l,k=null,j=J.ac(a),i=j.h(a,"stop_id")
-i=i==null?k:J.b5(i)
-if(i==null)i=""
-s=j.h(a,"stop_name")
-s=s==null?k:J.b5(s)
+abW(a){var s,r,q,p,o,n,m,l,k,j=null,i=J.ac(a),h=i.h(a,"stop_id")
+h=h==null?j:J.b5(h)
+if(h==null)h=""
+s=i.h(a,"stop_name")
+s=s==null?j:J.b5(s)
 if(s==null)s="\u672a\u77e5\u7ad9\u724c"
-r=A.i7(j.h(a,"sequence"))
-r=r==null?k:B.d.d5(r)
+r=A.i7(i.h(a,"sequence"))
+r=r==null?j:B.d.d5(r)
 if(r==null)r=0
-q=A.i7(j.h(a,"eta_minutes"))
-q=q==null?k:B.d.d5(q)
-p=A.i7(j.h(a,"estimate_seconds"))
-p=p==null?k:B.d.d5(p)
-o=A.i7(j.h(a,"stop_status"))
-o=o==null?k:B.d.d5(o)
-n=j.h(a,"eta_source")
-n=n==null?k:J.b5(n)
-m=A.i7(j.h(a,"latitude"))
-if(m==null)m=k
-l=A.i7(j.h(a,"longitude"))
-if(l==null)l=k
-return new A.ee(i,s,r,q,p,o,n,m,l,J.c(j.h(a,"is_substitute_stop"),!0))},
-ee:function ee(a,b,c,d,e,f,g,h,i,j){var _=this
+q=A.i7(i.h(a,"eta_minutes"))
+q=q==null?j:B.d.d5(q)
+p=A.i7(i.h(a,"estimate_seconds"))
+p=p==null?j:B.d.d5(p)
+o=A.i7(i.h(a,"stop_status"))
+o=o==null?j:B.d.d5(o)
+n=i.h(a,"eta_source")
+n=n==null?j:J.b5(n)
+m=J.c(i.h(a,"a2_arriving"),!0)
+l=A.i7(i.h(a,"latitude"))
+if(l==null)l=j
+k=A.i7(i.h(a,"longitude"))
+if(k==null)k=j
+return new A.ee(h,s,r,q,p,o,n,m,l,k,J.c(i.h(a,"is_substitute_stop"),!0))},
+ee:function ee(a,b,c,d,e,f,g,h,i,j,k){var _=this
 _.a=a
 _.b=b
 _.c=c
@@ -8757,7 +8758,8 @@ _.f=f
 _.r=g
 _.w=h
 _.x=i
-_.y=j},
+_.y=j
+_.z=k},
 b9i(){$.aYf=Date.now()/1000},
 aYe(b1,b2){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2=null,a3="raw_a1_latitude",a4="raw_a1_longitude",a5="latitude",a6="longitude",a7="gps_time",a8="tracking_mode",a9=b1.h(0,"position_state"),b0=a9==null?a2:J.b5(a9)
 a9=b1.h(0,"source")
@@ -53199,7 +53201,7 @@ r=o.a
 if(r.d)return o.nP(a.r,a.w)
 if(!a.as)return null
 for(r=J.aT(r.x),q=a.c;r.q();){p=r.gM(r)
-if(p.a===q)return o.nP(p.w,p.x)}return null},
+if(p.a===q)return o.nP(p.x,p.y)}return null},
 gFw(a){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=A.b([],t.K7)
 for(s=J.aT(this.a.w),r=t.q_,q=t.Qz,p=t.f;s.q();){o=s.gM(s)
 if(!p.b(o)||J.b5(J.a2(o,"direction"))!==""+this.a.c)continue
@@ -53247,7 +53249,7 @@ l=B.b.Fj(b3,new A.aG5(m))
 k=l>=0
 j=k?r.h(0,b3[l].a):b2
 if(j==null&&k){i=b3[l]
-h=b1.nP(i.w,i.x)
+h=b1.nP(i.x,i.y)
 if(h!=null){g=l>0?r.h(0,b3[l-1].a):b2
 k=l+1
 f=k<b3.length?r.h(0,b3[k].a):b2
@@ -53293,8 +53295,8 @@ r=A.aVb(a,19,u.d,"bus_app")
 q=A.apt(a,10,b.aBN(a0),0.3,t.K)
 p=A.b([],t._I)
 for(o=J.aT(b.a.x);o.q();){n=o.gM(o)
-m=n.w
-l=n.x
+m=n.x
+l=n.y
 if(b.nP(m,l)!=null){m=b.nP(m,l)
 m.toString
 p.push(new A.u4(m,A.Je(B.S4,n.b),22,22))}}for(o=a3.length,n=t.Id,k=0;k<a3.length;a3.length===o||(0,A.r)(a3),++k){j=a3[k]
@@ -53324,7 +53326,7 @@ A.aG9.prototype={
 $1(a){return a},
 $S:231}
 A.aGa.prototype={
-$1(a){return this.a.nP(a.w,a.x)},
+$1(a){return this.a.nP(a.x,a.y)},
 $S:294}
 A.aGb.prototype={
 $1(a){return this.a.GV(a)},
@@ -53850,8 +53852,8 @@ if(k==null)k=B.Vt
 h=k.length
 f=0
 for(;f<k.length;k.length===h||(0,A.r)(k),++f){b=k[f]
-g=b.w
-d=b.x
+g=b.x
+d=b.y
 a=A.uX(g,d)
 if(a==null)continue
 n.push(a)
@@ -53987,7 +53989,7 @@ f=1/0
 e=null
 for(a3=l,a4=A.aL(a3),a3=new A.bm(a3,J.bX(a3),a4.i("bm<E.E>")),a4=a4.i("E.E");a3.q();){a5=a3.d
 d=a5==null?a4.a(a5):a5
-c=A.uX(d.w,d.x)
+c=A.uX(d.x,d.y)
 if(c==null)continue
 if(g==null){a5=J.a2(k,d.a)
 a5=(a5==null?null:J.kB(a5,a8.a.c))!==!0}else a5=!1
@@ -54603,8 +54605,8 @@ s=h.Q
 s.toString
 g.a=-1
 r=new A.aM0()
-for(q=J.ac(s),p=500,o=0;o<J.bX(h.fr);++o){n=J.a2(h.fr,o).w
-m=J.a2(h.fr,o).x
+for(q=J.ac(s),p=500,o=0;o<J.bX(h.fr);++o){n=J.a2(h.fr,o).x
+m=J.a2(h.fr,o).y
 l=!0
 if(n!=null)if(m!=null)if(isFinite(n))if(isFinite(m))l=n===0&&m===0
 if(l)continue
@@ -54951,8 +54953,8 @@ if(r.ay&&J.dV(r.fr))return B.Ip
 s=r.cx
 if(s!=null)return A.dX(new A.aY(B.h5,A.bT(A.b([B.RH,B.b5,B.aaz,B.dZ,A.aUQ(s,q,B.bB),B.f8,A.agB(B.aaF,new A.aLR(r))],t.p),B.r,q,B.m,B.aI),q),q,q)
 return new A.GD(A.aUb(r.ax,new A.aLS(r),J.bX(r.fr),B.i6),new A.aLT(r),q)},
-ahC(a,b,c,d,a0){var s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=null,e=B.b.dl(a0,new A.aLW())
-if(d.y)s=B.ll
+ahC(a,b,c,d,a0){var s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=null,e=d.w||B.b.dl(a0,new A.aLW())
+if(d.z)s=B.ll
 else s=d.a===g.as?B.Ma:f
 r=g.c
 r.toString
@@ -56480,7 +56482,7 @@ aKy(a,b,c){return this.QH(a,null,b,c)},
 SR(a){var s,r,q,p,o,n,m=A.q(t.N,t.i),l=A.T(a,t.EM)
 B.b.d0(l,new A.as1())
 for(s=l.length,r=0,q=0;q<l.length;l.length===s||(0,A.r)(l),++q){p=l[q]
-o=A.uX(p.w,p.x)
+o=A.uX(p.x,p.y)
 if(o==null)continue
 n=this.aKy(o,r,!1)
 if(n!=null){r=Math.max(r,n.a)
@@ -56502,7 +56504,7 @@ A.arW.prototype={
 $2(a,b){return B.f.aZ(a.c,b.c)},
 $S:110}
 A.arX.prototype={
-$1(a){return A.uX(a.w,a.x)},
+$1(a){return A.uX(a.x,a.y)},
 $S:294}
 A.arY.prototype={
 $1(a){var s=J.b8C(a)
