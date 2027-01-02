@@ -54225,7 +54225,7 @@ i=A.bG(a.toUpperCase(),i,"").length===0}else i=!0
 if(i){s=1
 break}m.N(new A.aIX(m))
 p=4
-i=A.dd("http://127.0.0.1:6767/api/plate-lookup",0,null)
+i=A.dd("https://tristanmac-mini.tail7f114d.ts.net/api/plate-lookup",0,null)
 h=t.N
 g=A.aH(["Content-Type","application/json"],h,h)
 s=7
@@ -56137,7 +56137,7 @@ Aj(a){return this.aaf(a)},
 aaf(a){var s=0,r=A.L(t.z),q,p,o
 var $async$Aj=A.M(function(b,c){if(b===1)return A.I(c,r)
 for(;;)switch(s){case 0:s=3
-return A.D(A.i8(A.dd("http://127.0.0.1:6767/api/typhoon/route-status/"+A.ey(2,a.c,B.P,!1)+"/"+A.ey(2,a.b,B.P,!1),0,null).jD(0,A.aH(["route_uid",a.a],t.N,t.z))),$async$Aj)
+return A.D(A.i8(A.dd("https://tristanmac-mini.tail7f114d.ts.net/api/typhoon/route-status/"+A.ey(2,a.c,B.P,!1)+"/"+A.ey(2,a.b,B.P,!1),0,null).jD(0,A.aH(["route_uid",a.a],t.N,t.z))),$async$Aj)
 case 3:p=c
 o=p.b
 if(o!==200)throw A.e(A.cj("\u98b1\u98a8\u71df\u904b\u72c0\u614b\u8b80\u53d6\u5931\u6557\uff1aHTTP "+o))
@@ -56149,7 +56149,7 @@ return A.K($async$Aj,r)},
 vK(){var s=0,r=A.L(t.Eb),q,p,o,n
 var $async$vK=A.M(function(a,b){if(a===1)return A.I(b,r)
 for(;;)switch(s){case 0:s=3
-return A.D(A.i8(A.dd("http://127.0.0.1:6767/api/routes",0,null)),$async$vK)
+return A.D(A.i8(A.dd("https://tristanmac-mini.tail7f114d.ts.net/api/routes",0,null)),$async$vK)
 case 3:o=b
 n=o.b
 if(n!==200)throw A.e(A.cj("\u8def\u7dda\u7e3d\u8868\u8b80\u53d6\u5931\u6557\uff1aHTTP "+n+"\n"+o.gu9(0)))
@@ -56166,7 +56166,7 @@ vS(a,b,c){return this.aa1(a,b,c)},
 aa1(a,b,c){var s=0,r=A.L(t.AC),q,p,o
 var $async$vS=A.M(function(d,e){if(d===1)return A.I(e,r)
 for(;;)switch(s){case 0:s=3
-return A.D(A.i8(A.dd("http://127.0.0.1:6767/api/route/"+A.ey(2,a,B.P,!1)+"/"+A.ey(2,b,B.P,!1),0,null).jD(0,A.aH(["route_uid",c],t.N,t.z))),$async$vS)
+return A.D(A.i8(A.dd("https://tristanmac-mini.tail7f114d.ts.net/api/route/"+A.ey(2,a,B.P,!1)+"/"+A.ey(2,b,B.P,!1),0,null).jD(0,A.aH(["route_uid",c],t.N,t.z))),$async$vS)
 case 3:p=e
 o=p.b
 if(o!==200)throw A.e(A.cj("\u8def\u7dda\u8cc7\u8a0a\u8b80\u53d6\u5931\u6557\uff1aHTTP "+o+"\n"+p.gu9(0)))
@@ -56178,7 +56178,7 @@ return A.K($async$vS,r)},
 Ad(a,b,c,d,e){return this.aa0(a,b,c,d,e)},
 aa0(a,b,c,d,e){var s=0,r=A.L(t.Wk),q,p,o,n
 var $async$Ad=A.M(function(f,g){if(f===1)return A.I(g,r)
-for(;;)switch(s){case 0:o=A.dd("http://127.0.0.1:6767/api/bus/"+A.ey(2,a,B.P,!1)+"/"+A.ey(2,d,B.P,!1),0,null)
+for(;;)switch(s){case 0:o=A.dd("https://tristanmac-mini.tail7f114d.ts.net/api/bus/"+A.ey(2,a,B.P,!1)+"/"+A.ey(2,d,B.P,!1),0,null)
 n=A.q(t.N,t.z)
 n.m(0,"direction",""+b)
 n.m(0,"route_uid",e)
@@ -56198,7 +56198,7 @@ A8(a,b,c){return this.a9I(a,b,c)},
 a9I(a,b,c){var s=0,r=A.L(t.b5),q,p,o,n
 var $async$A8=A.M(function(d,e){if(d===1)return A.I(e,r)
 for(;;)switch(s){case 0:s=3
-return A.D(A.i8(A.dd("http://127.0.0.1:6767/api/fare-buffers/"+A.ey(2,a,B.P,!1)+"/"+A.ey(2,c,B.P,!1),0,null).jD(0,A.aH(["direction",""+b],t.N,t.z))).fp(0,B.iS),$async$A8)
+return A.D(A.i8(A.dd("https://tristanmac-mini.tail7f114d.ts.net/api/fare-buffers/"+A.ey(2,a,B.P,!1)+"/"+A.ey(2,c,B.P,!1),0,null).jD(0,A.aH(["direction",""+b],t.N,t.z))).fp(0,B.iS),$async$A8)
 case 3:n=e
 if(n.b!==200)throw A.e(A.cj("\u7968\u50f9\u8cc7\u6599\u8b80\u53d6\u5931\u6557"))
 p=t.a
@@ -56214,7 +56214,7 @@ return A.K($async$A8,r)},
 vT(a,b,c){return this.aa4(a,b,c)},
 aa4(a,b,c){var s=0,r=A.L(t.cV),q,p,o,n
 var $async$vT=A.M(function(d,e){if(d===1)return A.I(e,r)
-for(;;)switch(s){case 0:o=A.dd("http://127.0.0.1:6767/api/route-stops/"+A.ey(2,a,B.P,!1)+"/"+A.ey(2,c,B.P,!1),0,null)
+for(;;)switch(s){case 0:o=A.dd("https://tristanmac-mini.tail7f114d.ts.net/api/route-stops/"+A.ey(2,a,B.P,!1)+"/"+A.ey(2,c,B.P,!1),0,null)
 n=A.q(t.N,t.z)
 n.m(0,"direction",""+b)
 s=3
@@ -56234,7 +56234,7 @@ return A.K($async$vT,r)},
 Ae(a,b,c){return this.aa7(a,b,c)},
 aa7(a,b,c){var s=0,r=A.L(t.j),q,p,o,n
 var $async$Ae=A.M(function(d,e){if(d===1)return A.I(e,r)
-for(;;)switch(s){case 0:o=A.dd("http://127.0.0.1:6767/api/station-route-geometry/"+A.ey(2,a,B.P,!1)+"/"+A.ey(2,b,B.P,!1),0,null)
+for(;;)switch(s){case 0:o=A.dd("https://tristanmac-mini.tail7f114d.ts.net/api/station-route-geometry/"+A.ey(2,a,B.P,!1)+"/"+A.ey(2,b,B.P,!1),0,null)
 n=A.q(t.N,t.z)
 n.m(0,"route_uid",c)
 s=3
@@ -56251,7 +56251,7 @@ return A.K($async$Ae,r)},
 Ak(a,b,c,d){return this.aah(a,b,!0,d)},
 aah(a,b,c,d){var s=0,r=A.L(t.a),q,p,o,n
 var $async$Ak=A.M(function(e,f){if(e===1)return A.I(f,r)
-for(;;)switch(s){case 0:o=A.dd("http://127.0.0.1:6767/api/vehicle-overview/"+A.ey(2,a,B.P,!1),0,null)
+for(;;)switch(s){case 0:o=A.dd("https://tristanmac-mini.tail7f114d.ts.net/api/vehicle-overview/"+A.ey(2,a,B.P,!1),0,null)
 n=A.q(t.N,t.z)
 n.m(0,"route_uids",B.b.bp(d,","))
 n.m(0,"include_stops","true")
@@ -56270,7 +56270,7 @@ Aq(a){return this.aaA(a)},
 aaA(a){var s=0,r=A.L(t.b5),q,p,o
 var $async$Aq=A.M(function(b,c){if(b===1)return A.I(c,r)
 for(;;)switch(s){case 0:s=3
-return A.D(A.i8(A.dd("http://127.0.0.1:6767/api/station-search",0,null).jD(0,A.aH(["q",a],t.N,t.z))).fp(0,B.eq),$async$Aq)
+return A.D(A.i8(A.dd("https://tristanmac-mini.tail7f114d.ts.net/api/station-search",0,null).jD(0,A.aH(["q",a],t.N,t.z))).fp(0,B.eq),$async$Aq)
 case 3:p=c
 o=p.b
 if(o!==200)throw A.e(A.cj("\u7ad9\u724c\u641c\u5c0b HTTP "+o))
@@ -56283,7 +56283,7 @@ Aa(a,b){return this.a9Q(a,b)},
 a9Q(a,b){var s=0,r=A.L(t.b5),q,p,o
 var $async$Aa=A.M(function(c,d){if(c===1)return A.I(d,r)
 for(;;)switch(s){case 0:s=3
-return A.D(A.i8(A.dd("http://127.0.0.1:6767/api/nearby-stops",0,null).jD(0,A.aH(["lat",A.h(a),"lon",A.h(b)],t.N,t.z))).fp(0,B.eq),$async$Aa)
+return A.D(A.i8(A.dd("https://tristanmac-mini.tail7f114d.ts.net/api/nearby-stops",0,null).jD(0,A.aH(["lat",A.h(a),"lon",A.h(b)],t.N,t.z))).fp(0,B.eq),$async$Aa)
 case 3:p=d
 o=p.b
 if(o!==200)throw A.e(A.cj("\u9644\u8fd1\u7ad9\u724c HTTP "+o))
@@ -56297,7 +56297,7 @@ vU(a,b,c,d){return this.aa6(a,b,c,d)},
 aa5(a,b,c){return this.vU(a,!1,b,c)},
 aa6(a,b,c,d){var s=0,r=A.L(t.z),q,p,o,n
 var $async$vU=A.M(function(e,f){if(e===1)return A.I(f,r)
-for(;;)switch(s){case 0:o=A.dd("http://127.0.0.1:6767/api/station-board/"+A.ey(2,a,B.P,!1)+"/"+A.ey(2,d,B.P,!1),0,null)
+for(;;)switch(s){case 0:o=A.dd("https://tristanmac-mini.tail7f114d.ts.net/api/station-board/"+A.ey(2,a,B.P,!1)+"/"+A.ey(2,d,B.P,!1),0,null)
 n=A.q(t.N,t.z)
 n.m(0,"route_uid",c)
 n.m(0,"_ts",B.f.k(1000*Date.now()))
@@ -56316,7 +56316,7 @@ zi(a){return this.aIq(a)},
 aIq(a){var s=0,r=A.L(t.b5),q,p,o
 var $async$zi=A.M(function(b,c){if(b===1)return A.I(c,r)
 for(;;)switch(s){case 0:s=3
-return A.D(A.i8(A.dd("http://127.0.0.1:6767/api/metro-transfers",0,null).jD(0,A.aH(["station",a],t.N,t.z))).fp(0,B.eq),$async$zi)
+return A.D(A.i8(A.dd("https://tristanmac-mini.tail7f114d.ts.net/api/metro-transfers",0,null).jD(0,A.aH(["station",a],t.N,t.z))).fp(0,B.eq),$async$zi)
 case 3:p=c
 o=p.b
 if(o!==200)throw A.e(A.cj("\u8f49\u4e58\u8cc7\u6599 HTTP "+o))
@@ -56331,7 +56331,7 @@ var $async$FC=A.M(function(b,c){if(b===1)return A.I(c,r)
 for(;;)switch(s){case 0:p=t.N
 o=t.z
 s=3
-return A.D(A.i8(A.dd("http://127.0.0.1:6767/api/metro-transfer-map",0,null).jD(0,A.aH(["routes",a.bp(0,",")],p,o))).fp(0,B.Pt),$async$FC)
+return A.D(A.i8(A.dd("https://tristanmac-mini.tail7f114d.ts.net/api/metro-transfer-map",0,null).jD(0,A.aH(["routes",a.bp(0,",")],p,o))).fp(0,B.Pt),$async$FC)
 case 3:n=c
 m=n.b
 if(m!==200)throw A.e(A.cj("\u8f49\u4e58\u7ad9\u724c\u8f09\u5165\u5931\u6557 HTTP "+m))
@@ -56345,7 +56345,7 @@ zh(a,b){return this.aIo(a,b)},
 aIo(a,b){var s=0,r=A.L(t.Sx),q,p,o
 var $async$zh=A.M(function(c,d){if(c===1)return A.I(d,r)
 for(;;)switch(s){case 0:s=3
-return A.D(A.i8(A.dd("http://127.0.0.1:6767/api/metro-stop-links/"+A.ey(2,a,B.P,!1)+"/"+A.ey(2,b,B.P,!1),0,null)).fp(0,B.eq),$async$zh)
+return A.D(A.i8(A.dd("https://tristanmac-mini.tail7f114d.ts.net/api/metro-stop-links/"+A.ey(2,a,B.P,!1)+"/"+A.ey(2,b,B.P,!1),0,null)).fp(0,B.eq),$async$zh)
 case 3:p=d
 o=p.b
 if(o!==200)throw A.e(A.cj("\u8f49\u4e58\u7ad9\u724c\u5c0d\u7167 HTTP "+o))
@@ -56358,7 +56358,7 @@ return A.K($async$zh,r)},
 Ec(){var s=0,r=A.L(t.GU),q,p,o,n,m,l
 var $async$Ec=A.M(function(a,b){if(a===1)return A.I(b,r)
 for(;;)switch(s){case 0:s=3
-return A.D(A.i8(A.dd("http://127.0.0.1:6767/api/detour-notice/home",0,null)).fp(0,B.iS),$async$Ec)
+return A.D(A.i8(A.dd("https://tristanmac-mini.tail7f114d.ts.net/api/detour-notice/home",0,null)).fp(0,B.iS),$async$Ec)
 case 3:m=b
 l=m.b
 if(l!==200)throw A.e(A.cj("\u9996\u9801\u6539\u9053\u8aaa\u660e HTTP "+l))
@@ -56377,7 +56377,7 @@ Ed(a,b,c){return this.aDy(a,b,c)},
 aDy(a,b,c){var s=0,r=A.L(t.GU),q,p,o,n,m,l
 var $async$Ed=A.M(function(d,e){if(d===1)return A.I(e,r)
 for(;;)switch(s){case 0:s=3
-return A.D(A.i8(A.dd("http://127.0.0.1:6767/api/detour-notice/route/"+A.ey(2,a,B.P,!1)+"/"+A.ey(2,c,B.P,!1)+"/"+b,0,null)).fp(0,B.iS),$async$Ed)
+return A.D(A.i8(A.dd("https://tristanmac-mini.tail7f114d.ts.net/api/detour-notice/route/"+A.ey(2,a,B.P,!1)+"/"+A.ey(2,c,B.P,!1)+"/"+b,0,null)).fp(0,B.iS),$async$Ed)
 case 3:m=e
 l=m.b
 if(l!==200)throw A.e(A.cj("\u8def\u7dda\u6539\u9053\u8aaa\u660e HTTP "+l))
